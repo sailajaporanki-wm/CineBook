@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #8ba2dd;
+  color: #ffffff;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 30px;
+}
+
+.welcome-section {
+  margin-bottom: 50px;
+}
+
+.welcome-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.welcome-section p {
+  color: #a6adbb;
+  margin-bottom: 25px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px 18px;
+  border: 1px solid #343d50;
+  border-radius: 10px;
+  background: #1b2435;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #e94560;
+}
+
+.movies-section h2 {
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.movie-card {
+  background: #1b2435;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #293448;
+  transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-card h3 {
+  margin-bottom: 12px;
+}
+
+.movie-card p {
+  color: #b4bdcc;
+  margin-bottom: 10px;
+}
+
+.movie-card button {
+  padding: 10px 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #e94560;
+  color: white;
+  cursor: pointer;
+}
+
+.navlist a{
+      padding-right: 10px;
+}
