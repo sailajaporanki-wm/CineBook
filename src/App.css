@@ -206,6 +206,24 @@
   background: linear-gradient(to top, rgba(11, 13, 18, 0.85), transparent 55%);
 }
 
+.poster-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.movie-card:hover .poster-img {
+  transform: scale(1.04);
+}
+
+/* Real posters carry their own title art — keep only a soft top shade for the badges. */
+.poster:has(.poster-img)::after {
+  background: linear-gradient(to bottom, rgba(11, 13, 18, 0.55), transparent 30%);
+}
+
 .poster-title {
   position: relative;
   z-index: 1;

@@ -10,6 +10,7 @@ function App() {
     {
       id: 1,
       title: "Interstellar",
+      poster: "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
       genre: "Sci-Fi / Adventure",
       rating: 8.7,
       language: "English",
@@ -17,6 +18,7 @@ function App() {
     {
       id: 2,
       title: "Inception",
+      poster: "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
       genre: "Sci-Fi / Thriller",
       rating: 8.8,
       language: "English",
@@ -24,6 +26,7 @@ function App() {
     {
       id: 3,
       title: "Avatar",
+      poster: "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg",
       genre: "Sci-Fi / Adventure",
       rating: 7.8,
       language: "English",
@@ -31,6 +34,7 @@ function App() {
     {
       id: 4,
       title: "The Dark Knight",
+      poster: "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
       genre: "Action / Drama",
       rating: 9.0,
       language: "English",
