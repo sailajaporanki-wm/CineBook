@@ -1,47 +1,32 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import "./App.css";
 import Header from "./components/shared/Header";
 import MovieCard from "./components/shared/MovieCard";
+import { getMovies } from "./services/movieService";
 
 function App() {
   const [searchTerm, setSearchTerm] = useState("");
-  const movies = [
-    {
-      id: 1,
-      title: "Interstellar",
-      poster: "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
-      genre: "Sci-Fi / Adventure",
-      rating: 8.7,
-      language: "English",
-    },
-    {
-      id: 2,
-      title: "Inception",
-      poster: "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
-      genre: "Sci-Fi / Thriller",
-      rating: 8.8,
-      language: "English",
-    },
-    {
-      id: 3,
-      title: "Avatar",
-      poster: "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg",
-      genre: "Sci-Fi / Adventure",
-      rating: 7.8,
-      language: "English",
-    },
-    {
-      id: 4,
-      title: "The Dark Knight",
-      poster: "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-      genre: "Action / Drama",
-      rating: 9.0,
-      language: "English",
-    },
-  ];
+  const [movies, setMovies] = useState([]);
+const [loading, setLoading] = useState(true);
+const [error, setError] = useState("");
 
-  const filteredMovies = movies.filter((movie) =>
+useEffect(() => {
+  const fetchMovies = async () => {
+    try {
+      const data = await getMovies();
+      setMovies(data);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  fetchMovies();
+}, []);
+
+const filteredMovies = movies.filter((movie) =>
   movie.title.toLowerCase().includes(searchTerm.toLowerCase())
 );
   return (
@@ -79,17 +64,25 @@ function App() {
               </span>
             </div>
 
-            {filteredMovies.length > 0 ? (
-              <div className="movie-grid">
-                {filteredMovies.map((movie) => (
-                  <MovieCard key={movie.id} {...movie} />
-                ))}
-              </div>
-            ) : (
-              <div className="empty-state">
-                No movies match “{searchTerm}”.
-              </div>
-            )}
+            {loading ? (
+  <div className="loading-state">
+    Loading movies...
+  </div>
+) : error ? (
+  <div className="error-state">
+    {error}
+  </div>
+) : filteredMovies.length > 0 ? (
+  <div className="movie-grid">
+    {filteredMovies.map((movie) => (
+      <MovieCard key={movie.id} {...movie} />
+    ))}
+  </div>
+) : (
+  <div className="empty-state">
+    No movies match "{searchTerm}".
+  </div>
+)}
           </section>
         </div>
       </main>

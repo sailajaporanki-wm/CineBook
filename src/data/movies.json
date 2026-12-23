@@ -1,0 +1,149 @@
+
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Interstellar",
+      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "genre": "Sci-Fi / Adventure",
+      "rating": 8.7,
+      "language": "English",
+      "releaseYear": 2014
+    },
+    {
+      "id": "2",
+      "title": "Inception",
+      "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+      "genre": "Sci-Fi / Thriller",
+      "rating": 8.8,
+      "language": "English",
+      "releaseYear": 2010
+    },
+    {
+      "id": "3",
+      "title": "Avatar",
+      "poster": "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg",
+      "genre": "Sci-Fi / Adventure",
+      "rating": 7.8,
+      "language": "English",
+      "releaseYear": 2009
+    },
+    {
+      "id": "4",
+      "title": "The Dark Knight",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "genre": "Action / Crime",
+      "rating": 9.0,
+      "language": "English",
+      "releaseYear": 2008
+    },
+    {
+      "id": "5",
+      "title": "Oppenheimer",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "genre": "Biography / Drama",
+      "rating": 8.3,
+      "language": "English",
+      "releaseYear": 2023
+    },
+    {
+      "id": "6",
+      "title": "Dune: Part Two",
+      "poster": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+      "genre": "Sci-Fi / Adventure",
+      "rating": 8.5,
+      "language": "English",
+      "releaseYear": 2024
+    },
+    {
+      "id": "7",
+      "title": "Spider-Man: No Way Home",
+      "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "genre": "Action / Fantasy",
+      "rating": 8.2,
+      "language": "English",
+      "releaseYear": 2021
+    },
+    {
+      "id": "8",
+      "title": "Avengers: Endgame",
+      "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+      "genre": "Action / Sci-Fi",
+      "rating": 8.4,
+      "language": "English",
+      "releaseYear": 2019
+    },
+    {
+      "id": "9",
+      "title": "The Shawshank Redemption",
+      "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "genre": "Drama",
+      "rating": 9.3,
+      "language": "English",
+      "releaseYear": 1994
+    },
+    {
+      "id": "10",
+      "title": "Jawan",
+      "poster": "https://image.tmdb.org/t/p/w500/jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg",
+      "genre": "Action / Thriller",
+      "rating": 7.0,
+      "language": "Hindi",
+      "releaseYear": 2023
+    },
+    {
+      "id": "11",
+      "title": "RRR",
+      "poster": "https://image.tmdb.org/t/p/w500/nEufeZlyAOLqO2brrs0yeF1lgXO.jpg",
+      "genre": "Action / Drama",
+      "rating": 7.8,
+      "language": "Telugu",
+      "releaseYear": 2022
+    },
+    {
+      "id": "12",
+      "title": "Kalki 2898 AD",
+      "poster": "https://image.tmdb.org/t/p/w500/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
+      "genre": "Sci-Fi / Action",
+      "rating": 7.0,
+      "language": "Telugu",
+      "releaseYear": 2024
+    },
+    {
+      "id": "13",
+      "title": "Dangal",
+      "poster": "https://image.tmdb.org/t/p/w500/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
+      "genre": "Biography / Sports",
+      "rating": 8.3,
+      "language": "Hindi",
+      "releaseYear": 2016
+    },
+    {
+      "id": "14",
+      "title": "Drishyam",
+      "poster": "https://image.tmdb.org/t/p/w500/gPBldHTnqpgsrnDnSrAlFwE6Q1t.jpg",
+      "genre": "Crime / Thriller",
+      "rating": 8.2,
+      "language": "Malayalam",
+      "releaseYear": 2013
+    },
+    {
+      "id": "15",
+      "title": "Leo",
+      "poster": "https://image.tmdb.org/t/p/w500/2XUHC4lp3tDsgfFLFygNZ2x2Um9.jpg",
+      "genre": "Action / Thriller",
+      "rating": 7.2,
+      "language": "Tamil",
+      "releaseYear": 2023
+    },
+    {
+      "id": "16",
+      "title": "The Batman",
+      "poster": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "genre": "Action / Crime",
+      "rating": 7.8,
+      "language": "English",
+      "releaseYear": 2022
+    }
+  ]
+}
