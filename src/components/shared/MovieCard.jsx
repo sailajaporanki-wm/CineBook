@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 // Stable hue per title so each placeholder poster gets its own colour.
 function hueFor(text) {
@@ -7,7 +8,8 @@ function hueFor(text) {
   return hash;
 }
 
-function MovieCard({ title, genre, rating, language, poster }) {
+function MovieCard({ id, title, genre, rating, language, poster }) {
+    const navigate = useNavigate();
   const [isFavourite, setIsFavourite] = useState(false);
   const [posterFailed, setPosterFailed] = useState(false);
   const showPoster = poster && !posterFailed;
@@ -64,7 +66,13 @@ function MovieCard({ title, genre, rating, language, poster }) {
             <span className="tag">{language}</span>
           </div>
         </div>
-        <button type="button" className="book-btn">Book tickets</button>
+        <button
+  type="button"
+  className="book-btn"
+  onClick={() => navigate(`/movies/${id}`)}
+>
+  Book tickets
+</button>
       </div>
     </article>
   );
