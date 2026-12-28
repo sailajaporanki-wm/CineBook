@@ -1,5 +1,6 @@
 
 import { useState, useEffect } from "react";
+import { Grid } from "@mantine/core";
 
 import MovieCard from "../shared/MovieCard";
 import { getMovies } from "../../services/movieService";
@@ -78,11 +79,21 @@ function Home() {
           ) : error ? (
             <div className="error-state">{error}</div>
           ) : filteredMovies.length > 0 ? (
-            <div className="movie-grid">
-              {filteredMovies.map((movie) => (
-                <MovieCard key={movie.id} {...movie} />
-              ))}
-            </div>
+            // <div className="movie-grid">
+            //   {filteredMovies.map((movie) => (
+            //     <MovieCard key={movie.id} {...movie} />
+            //   ))}
+            // </div>
+            <Grid gutter={{ base: 14, sm: 24 }}>
+  {filteredMovies.map((movie) => (
+    <Grid.Col
+      key={movie.id}
+      span={{ base: 6, sm: 4, lg: 3 }}
+    >
+      <MovieCard {...movie} />
+    </Grid.Col>
+  ))}
+</Grid>
           ) : (
             <div className="empty-state">
               No movies match "{searchTerm}".

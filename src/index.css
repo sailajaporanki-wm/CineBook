@@ -4,9 +4,9 @@
   --surface-2: #1b202b;
   --border: #252b38;
   --border-strong: #343c4d;
-  --text: #e8eaf0;
-  --text-muted: #9aa3b5;
-  --text-faint: #6b7385;
+  --text: antiquewhite;
+  --text-muted: antiquewhite;
+  --text-faint: rgba(250, 235, 215, 0.6);
   --accent: #f5455c;
   --accent-hover: #ff5a70;
   --accent-soft: rgba(245, 69, 92, 0.14);
