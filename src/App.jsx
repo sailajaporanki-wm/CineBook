@@ -3,19 +3,18 @@ import "./App.css";
 
 import { Routes, Route } from "react-router-dom";
 
-import Header from "./components/shared/Header";
 import Home from "./components/pages/Home";
 import AppLayout from "./components/layout/AppLayout";
 import MovieReviews from "./components/pages/MovieReviews";
 import MovieDetails from "./components/pages/MovieDetails";
+import Payment from "./components/pages/Payment";
+import Bookings from "./components/pages/Bookings";
 
 
 function App() {
   
   return (
     <div className="app">
-      <Header />
-
       <Routes>
         <Route element={<AppLayout />}>
         <Route path="/" element={<Home />} />
@@ -23,6 +22,9 @@ function App() {
         <Route path="movies/:id" element={<MovieDetails />}>
           <Route path="reviews" element={<MovieReviews />} />
         </Route>
+
+        <Route path="payment" element={<Payment />} />
+        <Route path="bookings" element={<Bookings />} />
       </Route>
       </Routes>
     </div>

@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
+import { useDisclosure } from "@mantine/hooks";
 import {
-    Box,
   Card,
   Image,
   Badge,
@@ -12,6 +12,9 @@ import {
   ActionIcon,
   Center
 } from "@mantine/core";
+
+import BookingModal from "../booking/BookingModal";
+
 // Stable hue per title so each placeholder poster gets its own colour.
 function hueFor(text) {
   let hash = 0;
@@ -20,7 +23,7 @@ function hueFor(text) {
 }
 
 function MovieCard({ id, title, genre, rating, language, poster }) {
-    const navigate = useNavigate();
+  const [bookingOpened, { open: openBooking, close: closeBooking }] = useDisclosure(false);
   const [isFavourite, setIsFavourite] = useState(false);
   const [posterFailed, setPosterFailed] = useState(false);
   const showPoster = poster && !posterFailed;
@@ -103,24 +106,8 @@ function MovieCard({ id, title, genre, rating, language, poster }) {
   </div>
 </Card.Section>
 </Card>
-      {/* <div className="movie-info">
-        <div>
-          <h3>{title}</h3>
-          <div className="meta">
-            <span className="tag">{genre}</span>
-            <span className="tag">{language}</span>
-          </div>
-        </div>
-        <button
-  type="button"
-  className="book-btn"
-  onClick={() => navigate(`/movies/${id}`)}
->
-  Book tickets
-</button>
-      </div> */}
       <Stack gap="sm" p="md">
-  <Text fw={700} size="lg" c="white">
+  <Text component={Link} to={`/movies/${id}`} fw={700} size="lg" c="white">
     {title}
   </Text>
 
@@ -158,19 +145,17 @@ function MovieCard({ id, title, genre, rating, language, poster }) {
 
   <Button
     fullWidth
-    onClick={() => navigate(`/movies/${id}`)}
-    styles={{
-      root: {
-        backgroundColor: "#f43f5e",
-        "&:hover": {
-          backgroundColor: "#e63755",
-        },
-      },
-    }}
+    onClick={openBooking}
   >
     Book tickets
   </Button>
 </Stack>
+
+      <BookingModal
+        opened={bookingOpened}
+        onClose={closeBooking}
+        movie={{ id, title, genre, language, poster }}
+      />
     </article>
   );
 }

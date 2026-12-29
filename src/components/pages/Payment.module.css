@@ -1,0 +1,215 @@
+.page {
+  padding: 40px 0 80px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.back:hover {
+  color: var(--text);
+}
+
+.heading {
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.panelTitle {
+  font-size: 16px;
+  font-weight: 650;
+  margin-bottom: 16px;
+}
+
+/* ---------- Tabs ---------- */
+
+.tabList {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 4px;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.tabList::before {
+  display: none;
+}
+
+.tab {
+  flex: 1;
+  border-radius: 9px;
+  border: none;
+  color: var(--text-muted);
+  font-weight: 600;
+  padding: 10px 12px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tab:hover {
+  background: var(--surface-2);
+}
+
+.tab[data-active] {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ---------- Inputs ---------- */
+
+.input {
+  background: var(--bg);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.input::placeholder {
+  color: var(--text-faint);
+}
+
+.input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.inputLabel {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.mono {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+
+.demoNote {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  color: var(--text-faint);
+  margin-top: 16px;
+}
+
+.payButton {
+  height: 50px;
+  font-size: 16px;
+  margin-top: 20px;
+  box-shadow: 0 8px 24px rgba(244, 63, 94, 0.3);
+}
+
+/* ---------- Summary ---------- */
+
+.summaryMovie {
+  display: flex;
+  gap: 14px;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.summaryPoster {
+  width: 72px;
+  height: 108px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+  background: var(--surface-2);
+}
+
+.summaryTitle {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.summaryMeta {
+  font-size: 13px;
+  color: var(--text-faint);
+  margin-top: 4px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.row span:last-child {
+  color: var(--text);
+  text-align: right;
+}
+
+.divider {
+  border-top: 1px dashed var(--border-strong);
+  margin: 14px 0;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-weight: 700;
+}
+
+.total strong {
+  font-size: 22px;
+}
+
+/* ---------- Success ---------- */
+
+.success {
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.successIcon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+}
+
+.bookingId {
+  display: inline-block;
+  margin: 8px 0 24px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.successPanel {
+  text-align: left;
+  margin-bottom: 24px;
+}

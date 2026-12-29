@@ -9,7 +9,8 @@ function AppLayout() {
       header={{ height: 64 }}
       padding={0}
     >
-      <AppShell.Header>
+      {/* Our .site-header already has its own background, blur and border. */}
+      <AppShell.Header withBorder={false} bg="transparent">
         <Header />
       </AppShell.Header>
 
